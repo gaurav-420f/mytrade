@@ -1,29 +1,7 @@
 {
-  "timestamp": "2026-12-24 23:20:18",
+  "timestamp": "2026-12-24 23:21:50",
   "sectors": {
     "Nifty Bank": [
-      {
-        "symbol": "YESBANK",
-        "score": 80,
-        "tech": 28,
-        "mom": 20,
-        "fund": 20,
-        "news": 12,
-        "pe": 14.9,
-        "rsi": 35.3,
-        "price": 19.69,
-        "change": 11.05,
-        "news_items": [
-          {
-            "title": "Market Update",
-            "source": "NSE Feed",
-            "link": "#"
-          }
-        ],
-        "intensity": 24.59608046604998,
-        "vol_surge": 3.72,
-        "today_change": 6.61
-      },
       {
         "symbol": "SBIN",
         "score": 75,
