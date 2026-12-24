@@ -1,13 +1,293 @@
 {
-  "timestamp": "2026-12-24 22:04:44",
+  "timestamp": "2026-12-24 22:06:18",
   "sectors": {
-    "Nifty Bank": [],
+    "Nifty Bank": [
+      {
+        "symbol": "YESBANK",
+        "score": 80,
+        "tech": 28,
+        "mom": 20,
+        "fund": 20,
+        "news": 12,
+        "pe": 14.9,
+        "rsi": 35.3,
+        "price": 19.69,
+        "change": 11.05,
+        "news_items": [
+          {
+            "title": "Market Update",
+            "source": "NSE Feed",
+            "link": "#"
+          }
+        ],
+        "intensity": 24.59608046604998,
+        "vol_surge": 3.72,
+        "today_change": 6.61
+      },
+      {
+        "symbol": "SBIN",
+        "score": 75,
+        "tech": 25,
+        "mom": 10,
+        "fund": 20,
+        "news": 20,
+        "pe": 11.1,
+        "rsi": 48.8,
+        "price": 1092.0,
+        "change": 0.85,
+        "news_items": [
+          {
+            "title": "Market Update",
+            "source": "NSE Feed",
+            "link": "#"
+          }
+        ],
+        "intensity": 0.012322523432572542,
+        "vol_surge": 0.67,
+        "today_change": 0.02
+      },
+      {
+        "symbol": "INDUSINDBK",
+        "score": 66,
+        "tech": 25,
+        "mom": 10,
+        "fund": 15,
+        "news": 16,
+        "pe": 26.4,
+        "rsi": 71.2,
+        "price": 1015.2,
+        "change": 2.99,
+        "news_items": [
+          {
+            "title": "Market Update",
+            "source": "NSE Feed",
+            "link": "#"
+          }
+        ],
+        "intensity": 3.38413935527173,
+        "vol_surge": 1.54,
+        "today_change": 2.2
+      }
+    ],
     "Nifty IT": [],
-    "Nifty Auto": [],
-    "Nifty Pharma": [],
-    "Nifty Metal": [],
+    "Nifty Auto": [
+      {
+        "symbol": "BAJAJ-AUTO",
+        "score": 62,
+        "tech": 25,
+        "mom": 10,
+        "fund": 15,
+        "news": 12,
+        "pe": 22.2,
+        "rsi": 68.2,
+        "price": 10385.0,
+        "change": 0.72,
+        "news_items": [
+          {
+            "title": "Market Update",
+            "source": "NSE Feed",
+            "link": "#"
+          }
+        ],
+        "intensity": 0.35615034388343864,
+        "vol_surge": 1.05,
+        "today_change": 0.34
+      }
+    ],
+    "Nifty Pharma": [
+      {
+        "symbol": "DIVISLAB",
+        "score": 60,
+        "tech": 25,
+        "mom": 10,
+        "fund": 5,
+        "news": 20,
+        "pe": 102.0,
+        "rsi": 72.9,
+        "price": 12929.0,
+        "change": 1.53,
+        "news_items": [
+          {
+            "title": "Market Update",
+            "source": "NSE Feed",
+            "link": "#"
+          }
+        ],
+        "intensity": 0.2735085349623993,
+        "vol_surge": 0.84,
+        "today_change": 0.33
+      }
+    ],
+    "Nifty Metal": [
+      {
+        "symbol": "HINDALCO",
+        "score": 75,
+        "tech": 25,
+        "mom": 10,
+        "fund": 20,
+        "news": 20,
+        "pe": 10.7,
+        "rsi": 44.4,
+        "price": 919.55,
+        "change": 0.59,
+        "news_items": [
+          {
+            "title": "Market Update",
+            "source": "NSE Feed",
+            "link": "#"
+          }
+        ],
+        "intensity": 0.12288702955235681,
+        "vol_surge": 0.63,
+        "today_change": 0.2
+      },
+      {
+        "symbol": "COALINDIA",
+        "score": 60,
+        "tech": 20,
+        "mom": 0,
+        "fund": 20,
+        "news": 20,
+        "pe": 7.1,
+        "rsi": 34.4,
+        "price": 383.0,
+        "change": -1.11,
+        "news_items": [
+          {
+            "title": "Market Update",
+            "source": "NSE Feed",
+            "link": "#"
+          }
+        ],
+        "intensity": 0.12016733257704122,
+        "vol_surge": 0.77,
+        "today_change": 0.16
+      },
+      {
+        "symbol": "JSWSTEEL",
+        "score": 49,
+        "tech": 25,
+        "mom": 0,
+        "fund": 20,
+        "news": 4,
+        "pe": 11.3,
+        "rsi": 46.5,
+        "price": 1309.4,
+        "change": -0.23,
+        "news_items": [
+          {
+            "title": "Market Update",
+            "source": "NSE Feed",
+            "link": "#"
+          }
+        ],
+        "intensity": 0.1423318251872117,
+        "vol_surge": 0.85,
+        "today_change": 0.17
+      }
+    ],
     "Nifty FMCG": [],
-    "Nifty Energy": [],
-    "Nifty Midcap 100": []
+    "Nifty Energy": [
+      {
+        "symbol": "IOC",
+        "score": 90,
+        "tech": 40,
+        "mom": 10,
+        "fund": 20,
+        "news": 20,
+        "pe": 4.3,
+        "rsi": 40.9,
+        "price": 146.69,
+        "change": 3.0,
+        "news_items": [
+          {
+            "title": "Market Update",
+            "source": "NSE Feed",
+            "link": "#"
+          }
+        ],
+        "intensity": 0.37112302950341713,
+        "vol_surge": 0.99,
+        "today_change": 0.38
+      },
+      {
+        "symbol": "ADANIGREEN",
+        "score": 50,
+        "tech": 25,
+        "mom": 0,
+        "fund": 5,
+        "news": 20,
+        "pe": 97.5,
+        "rsi": 52.6,
+        "price": 1072.2,
+        "change": -3.65,
+        "news_items": [
+          {
+            "title": "Market Update",
+            "source": "NSE Feed",
+            "link": "#"
+          }
+        ],
+        "intensity": 3.4303226503756683,
+        "vol_surge": 2.04,
+        "today_change": 1.68
+      }
+    ],
+    "Nifty Midcap 100": [
+      {
+        "symbol": "BBL",
+        "score": 70,
+        "tech": 35,
+        "mom": 20,
+        "fund": 15,
+        "news": 0,
+        "pe": 24.5,
+        "rsi": 37.9,
+        "price": 2815.0,
+        "change": 15.06,
+        "news_items": [],
+        "intensity": 38.04916849129508,
+        "vol_surge": 4.26,
+        "today_change": 8.94
+      },
+      {
+        "symbol": "JUBLINGREA",
+        "score": 65,
+        "tech": 18,
+        "mom": 20,
+        "fund": 15,
+        "news": 12,
+        "pe": 30.0,
+        "rsi": 79.9,
+        "price": 662.4,
+        "change": 15.59,
+        "news_items": [
+          {
+            "title": "Market Update",
+            "source": "NSE Feed",
+            "link": "#"
+          }
+        ],
+        "intensity": 1175.243329120439,
+        "vol_surge": 78.93,
+        "today_change": 14.89
+      },
+      {
+        "symbol": "MMTC",
+        "score": 53,
+        "tech": 28,
+        "mom": 10,
+        "fund": 15,
+        "news": 0,
+        "pe": 25.5,
+        "rsi": 23.0,
+        "price": 51.33,
+        "change": 2.78,
+        "news_items": [],
+        "intensity": 1109.8124240724765,
+        "vol_surge": 177.53,
+        "today_change": 6.25
+      }
+    ]
   }
 }
