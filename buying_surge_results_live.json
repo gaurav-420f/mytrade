@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24 23:27:59",
+  "timestamp": "2026-12-25 21:40:24",
   "sectors": {
     "Nifty Bank": [
       {
@@ -16,11 +16,16 @@
         "news_items": [
           {
             "title": "Market Update",
-            "source": "NSE Feed",
+            "source": "NSE Feed (Today)",
+            "link": "#"
+          },
+          {
+            "title": "Market Update",
+            "source": "NSE Feed (Today)",
             "link": "#"
           }
         ],
-        "intensity": 24.59608046604998,
+        "intensity": 24.55947598684074,
         "vol_surge": 3.72,
         "today_change": 6.61
       },
@@ -38,12 +43,17 @@
         "news_items": [
           {
             "title": "Market Update",
-            "source": "NSE Feed",
+            "source": "NSE Feed (Today)",
+            "link": "#"
+          },
+          {
+            "title": "Market Update",
+            "source": "NSE Feed (Today)",
             "link": "#"
           }
         ],
-        "intensity": 0.012322523432572542,
-        "vol_surge": 0.67,
+        "intensity": 0.01206892567666915,
+        "vol_surge": 0.66,
         "today_change": 0.02
       },
       {
@@ -60,12 +70,17 @@
         "news_items": [
           {
             "title": "Market Update",
-            "source": "NSE Feed",
+            "source": "NSE Feed (Today)",
+            "link": "#"
+          },
+          {
+            "title": "Market Update",
+            "source": "NSE Feed (Today)",
             "link": "#"
           }
         ],
-        "intensity": 3.38413935527173,
-        "vol_surge": 1.54,
+        "intensity": 3.3657823158703524,
+        "vol_surge": 1.53,
         "today_change": 2.2
       }
     ],
@@ -85,11 +100,16 @@
         "news_items": [
           {
             "title": "Market Update",
-            "source": "NSE Feed",
+            "source": "NSE Feed (Today)",
+            "link": "#"
+          },
+          {
+            "title": "Market Update",
+            "source": "NSE Feed (Today)",
             "link": "#"
           }
         ],
-        "intensity": 0.35615034388343864,
+        "intensity": 0.3562249056711368,
         "vol_surge": 1.05,
         "today_change": 0.34
       }
@@ -109,12 +129,17 @@
         "news_items": [
           {
             "title": "Market Update",
-            "source": "NSE Feed",
+            "source": "NSE Feed (Today)",
+            "link": "#"
+          },
+          {
+            "title": "Market Update",
+            "source": "NSE Feed (Today)",
             "link": "#"
           }
         ],
-        "intensity": 0.2735085349623993,
-        "vol_surge": 0.84,
+        "intensity": 0.27058936669485534,
+        "vol_surge": 0.83,
         "today_change": 0.33
       }
     ],
@@ -133,12 +158,17 @@
         "news_items": [
           {
             "title": "Market Update",
-            "source": "NSE Feed",
+            "source": "NSE Feed (Today)",
+            "link": "#"
+          },
+          {
+            "title": "Market Update",
+            "source": "NSE Feed (Today)",
             "link": "#"
           }
         ],
-        "intensity": 0.12288702955235681,
-        "vol_surge": 0.63,
+        "intensity": 0.11962410201097327,
+        "vol_surge": 0.61,
         "today_change": 0.2
       },
       {
@@ -155,35 +185,45 @@
         "news_items": [
           {
             "title": "Market Update",
-            "source": "NSE Feed",
+            "source": "NSE Feed (Today)",
+            "link": "#"
+          },
+          {
+            "title": "Market Update",
+            "source": "NSE Feed (Today)",
             "link": "#"
           }
         ],
-        "intensity": 0.12016733257704122,
-        "vol_surge": 0.77,
+        "intensity": 0.11744290869395567,
+        "vol_surge": 0.75,
         "today_change": 0.16
       },
       {
-        "symbol": "JSWSTEEL",
-        "score": 49,
-        "tech": 25,
+        "symbol": "HINDZINC",
+        "score": 52,
+        "tech": 20,
         "mom": 0,
         "fund": 20,
-        "news": 4,
-        "pe": 11.3,
-        "rsi": 46.5,
-        "price": 1309.4,
-        "change": -0.23,
+        "news": 12,
+        "pe": 10.8,
+        "rsi": 39.9,
+        "price": 534.4,
+        "change": -0.63,
         "news_items": [
           {
             "title": "Market Update",
-            "source": "NSE Feed",
+            "source": "NSE Feed (Today)",
+            "link": "#"
+          },
+          {
+            "title": "Market Update",
+            "source": "NSE Feed (Today)",
             "link": "#"
           }
         ],
-        "intensity": 0.1423318251872117,
-        "vol_surge": 0.85,
-        "today_change": 0.17
+        "intensity": 0.10694883125618795,
+        "vol_surge": 0.39,
+        "today_change": 0.27
       }
     ],
     "Nifty FMCG": [],
@@ -202,11 +242,16 @@
         "news_items": [
           {
             "title": "Market Update",
-            "source": "NSE Feed",
+            "source": "NSE Feed (Today)",
+            "link": "#"
+          },
+          {
+            "title": "Market Update",
+            "source": "NSE Feed (Today)",
             "link": "#"
           }
         ],
-        "intensity": 0.37112302950341713,
+        "intensity": 0.37133267767747946,
         "vol_surge": 0.99,
         "today_change": 0.38
       },
@@ -224,16 +269,75 @@
         "news_items": [
           {
             "title": "Market Update",
-            "source": "NSE Feed",
+            "source": "NSE Feed (Today)",
+            "link": "#"
+          },
+          {
+            "title": "Market Update",
+            "source": "NSE Feed (Today)",
             "link": "#"
           }
         ],
-        "intensity": 3.4303226503756683,
-        "vol_surge": 2.04,
+        "intensity": 3.4147424991293764,
+        "vol_surge": 2.03,
         "today_change": 1.68
       }
     ],
-    "Nifty Midcap 100": [
+    "Nifty Midcap 500": [
+      {
+        "symbol": "ENGINERSIN",
+        "score": 90,
+        "tech": 35,
+        "mom": 20,
+        "fund": 15,
+        "news": 20,
+        "pe": 20.9,
+        "rsi": 30.4,
+        "price": 333.65,
+        "change": 11.64,
+        "news_items": [
+          {
+            "title": "Market Update",
+            "source": "NSE Feed (Today)",
+            "link": "#"
+          },
+          {
+            "title": "Market Update",
+            "source": "NSE Feed (Today)",
+            "link": "#"
+          }
+        ],
+        "intensity": 7.713231359720514,
+        "vol_surge": 2.8,
+        "today_change": 2.76
+      },
+      {
+        "symbol": "POLICYBZR",
+        "score": 71,
+        "tech": 40,
+        "mom": 10,
+        "fund": 5,
+        "news": 16,
+        "pe": 70.8,
+        "rsi": 41.0,
+        "price": 1226.6,
+        "change": 1.71,
+        "news_items": [
+          {
+            "title": "Market Update",
+            "source": "NSE Feed (Today)",
+            "link": "#"
+          },
+          {
+            "title": "Market Update",
+            "source": "NSE Feed (Today)",
+            "link": "#"
+          }
+        ],
+        "intensity": 0.8624865704226373,
+        "vol_surge": 0.53,
+        "today_change": 1.62
+      },
       {
         "symbol": "BBL",
         "score": 70,
@@ -246,48 +350,48 @@
         "price": 2815.0,
         "change": 15.06,
         "news_items": [],
-        "intensity": 38.04916849129508,
+        "intensity": 38.049474263881216,
         "vol_surge": 4.26,
         "today_change": 8.94
-      },
-      {
-        "symbol": "JUBLINGREA",
-        "score": 65,
-        "tech": 18,
-        "mom": 20,
-        "fund": 15,
-        "news": 12,
-        "pe": 30.0,
-        "rsi": 79.9,
-        "price": 662.4,
-        "change": 15.59,
-        "news_items": [
-          {
-            "title": "Market Update",
-            "source": "NSE Feed",
-            "link": "#"
-          }
-        ],
-        "intensity": 1175.243329120439,
-        "vol_surge": 78.93,
-        "today_change": 14.89
-      },
-      {
-        "symbol": "MMTC",
-        "score": 53,
-        "tech": 28,
-        "mom": 10,
-        "fund": 15,
-        "news": 0,
-        "pe": 25.5,
-        "rsi": 23.0,
-        "price": 51.33,
-        "change": 2.78,
-        "news_items": [],
-        "intensity": 1109.8124240724765,
-        "vol_surge": 177.53,
-        "today_change": 6.25
       }
     ]
-  }
+  },
+  "gap_up_watchlist": [
+    {
+      "symbol": "GRASIM",
+      "gap_score": 90,
+      "closing_range": 86.3,
+      "vol_surge": 1.6,
+      "today_gain": 0.83,
+      "price": 3123.4,
+      "catalyst": "Closed near high (86% range) with 1.6x vol"
+    },
+    {
+      "symbol": "YESBANK",
+      "gap_score": 85,
+      "closing_range": 70.3,
+      "vol_surge": 3.72,
+      "today_gain": 6.84,
+      "price": 19.69,
+      "catalyst": "Closed near high (70% range) with 3.7x vol"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "gap_score": 65,
+      "closing_range": 57.9,
+      "vol_surge": 1.53,
+      "today_gain": 1.83,
+      "price": 1015.2,
+      "catalyst": "Closed near high (58% range) with 1.5x vol"
+    },
+    {
+      "symbol": "JUBLINGREA",
+      "gap_score": 65,
+      "closing_range": 58.5,
+      "vol_surge": 78.93,
+      "today_gain": 5.14,
+      "price": 662.4,
+      "catalyst": "Closed near high (58% range) with 78.9x vol"
+    }
+  ]
 }
