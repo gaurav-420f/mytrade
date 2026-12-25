@@ -3,38 +3,59 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Elite NSE Dashboard - Multi-Sector Live</title>
+  <title>Elite NSE Trading Terminal - Multi-Sector & Gap-Up</title>
   <style>
     :root {
       --bg: #0d1117; --card: #161b22; --border: #30363d;
       --text: #c9d1d9; --green: #238636; --accent: #58a6ff;
-      --gold: #ffd700; --orange: #f0883e;
+      --gold: #ffd700; --orange: #f0883e; --purple: #a371f7;
     }
     body { margin:0; font-family:'Segoe UI',sans-serif; background:var(--bg); color:var(--text); padding:20px; }
     .header { text-align:center; padding-bottom:20px; border-bottom:1px solid var(--border); margin-bottom:30px; }
+
+    /* Gap-Up Section */
+    .gap-section { margin-bottom:35px; background:rgba(163,113,247,0.05); border:2px solid var(--purple); border-radius:15px; padding:20px; }
+    .gap-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:15px; }
+    .gap-card { background:#0d1117; border:1px solid var(--purple); border-radius:10px; padding:15px; }
+
+    /* Elite Top 3 */
     .elite-container { display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:20px; margin-bottom:40px; border:2px solid var(--gold); padding:20px; border-radius:15px; background:rgba(255,215,0,0.02); }
-    .sector-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(350px, 1fr)); gap:20px; }
+
+    .sector-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(380px, 1fr)); gap:20px; }
     .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:15px; position:relative; }
+
     .symbol { font-size:18px; font-weight:800; color:#fff; }
-    .score-badge { position:absolute; top:15px; right:15px; background:var(--green); color:#fff; padding:3px 10px; border-radius:20px; font-weight:bold; }
-    .metrics { display:grid; grid-template-columns:repeat(4, 1fr); gap:10px; margin:15px 0; background:#0d1117; padding:10px; border-radius:8px; text-align:center; font-size:12px; }
-    .metrics b { display:block; color:#fff; font-size:14px; margin-bottom:3px; }
-    .btn-chart { display:inline-block; margin-top:10px; color:var(--accent); text-decoration:none; font-size:12px; font-weight:bold; border:1px solid var(--accent); padding:5px 12px; border-radius:5px; }
-    .btn-chart:hover { background:var(--accent); color:#fff; }
+    .score-badge { position:absolute; top:15px; right:15px; background:var(--green); color:#fff; padding:3px 10px; border-radius:20px; font-weight:bold; font-size:12px; }
+
+    .metrics { display:grid; grid-template-columns:repeat(4, 1fr); gap:10px; margin:15px 0; background:#0d1117; padding:10px; border-radius:8px; text-align:center; font-size:11px; }
+    .metrics b { display:block; color:#fff; font-size:13px; margin-bottom:3px; }
+
     .news-box { border-top:1px dashed var(--border); margin-top:10px; padding-top:10px; font-size:11px; }
     .news-tag { color:var(--orange); font-weight:bold; }
+    .news-meta { font-size:10px; color:#8b949e; display:block; margin-top:3px; }
+
+    .btn-chart { display:inline-block; margin-top:10px; color:var(--accent); text-decoration:none; font-size:11px; font-weight:bold; border:1px solid var(--accent); padding:4px 10px; border-radius:5px; }
+    .btn-chart:hover { background:var(--accent); color:#fff; }
   </style>
 </head>
 <body>
   <div class="header">
-    <h1>🚀 NSE ELITE MULTI-SECTOR DASHBOARD</h1>
+    <h1>🚀 NSE ELITE MULTI-SECTOR TRADING TERMINAL</h1>
     <div id="time" style="color:var(--orange); font-size:12px;">Waiting for data...</div>
   </div>
 
-  <h3 style="color:var(--gold); text-align:center;">🏆 OVERALL MARKET LEADERS (HIGHEST BUYING + SCORE)</h3>
+  <!-- Next Day Gap-Up Watchlist -->
+  <div class="gap-section">
+    <h3 style="color:var(--purple); margin-top:0; text-align:center;">🔮 NEXT SESSION GAP-UP WATCHLIST (OVERNIGHT SELECTIONS)</h3>
+    <div class="gap-grid" id="gapUp"></div>
+  </div>
+
+  <!-- Elite Leaders -->
+  <h3 style="color:var(--gold); text-align:center;">🏆 MARKET LEADERS (RANKED BY SURGE & MOMENTUM)</h3>
   <div class="elite-container" id="elite"></div>
 
-  <h3 style="color:#fff;">📂 SECTOR WISE TOP 3</h3>
+  <!-- Sector Wise Breakdown -->
+  <h3 style="color:#fff;">📂 SECTOR-WISE TOP 3 (MIDCAP 500 INCLUDED)</h3>
   <div class="sector-grid" id="sectors"></div>
 
   <script>
@@ -46,11 +67,26 @@
         const data = await res.json();
         document.getElementById('time').innerText = 'Last Updated: ' + data.timestamp;
 
+        // Gap Up Watchlist
+        document.getElementById('gapUp').innerHTML = (data.gap_up_watchlist || []).map(g => `
+          <div class="gap-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <span style="font-weight:800; color:#fff;">${g.symbol}</span>
+              <span style="font-size:10px; background:var(--purple); color:#fff; padding:2px 8px; border-radius:10px;">${g.gap_score}% Prob</span>
+            </div>
+            <div style="font-size:11px; color:#8b949e;">${g.catalyst}</div>
+            <div style="margin-top:10px; display:flex; justify-content:space-between; font-size:12px;">
+              <span>₹${g.price}</span>
+              <span style="color:#3fb950">+${g.today_gain}%</span>
+            </div>
+          </div>
+        `).join('');
+
         let all = [];
         let sectorHtml = '';
 
         for (const [name, stocks] of Object.entries(data.sectors)) {
-          let sHtml = `<div class="card" style="border-top:4px solid var(--accent);"><h4 style="margin:0 0 15px 0;">${name}</h4>`;
+          let sHtml = `<div class="card" style="border-top:4px solid var(--accent);"><h4 style="margin:0 0 15px 0; color:var(--accent); font-size:14px;">${name}</h4>`;
           stocks.forEach((s, i) => {
             s.sector = name; all.push(s);
             sHtml += renderStock(s, i+1);
@@ -60,10 +96,17 @@
         }
         document.getElementById('sectors').innerHTML = sectorHtml;
 
-        all.sort((a,b) => b.score - a.score || b.intensity - a.intensity);
+        // Overall Elite Picks: Custom ranking logic for 80+ score stocks
+        all.sort((a,b) => {
+           if (a.score >= 80 && b.score >= 80) {
+             return (b.vol_surge * b.change) - (a.vol_surge * a.change);
+           }
+           return b.score - a.score;
+        });
+
         document.getElementById('elite').innerHTML = all.slice(0,3).map((s,i) => renderStock(s, i+1, true)).join('');
 
-      } catch(e) { console.log(e); }
+      } catch(e) { console.error(e); }
     }
 
     function renderStock(s, rank, isElite=false) {
@@ -71,17 +114,23 @@
       const fiveDayColor = s.change >= 0 ? '#3fb950' : '#f85149';
       return `
         <div style="margin-bottom:20px; border-bottom:1px solid #30363d; padding-bottom:15px; position:relative;">
-          <div class="symbol">#${rank} ${s.symbol} <span style="font-size:10px; color:var(--accent);">${s.sector || ''}</span></div>
+          <div class="symbol">${isElite ? '🏆 ' : ''}${s.symbol} <span style="font-size:9px; color:var(--accent);">${s.sector || ''}</span></div>
           <div class="score-badge" style="background:${isElite ? 'var(--gold)' : 'var(--green)'}; color:${isElite ? '#000' : '#fff'}">Score: ${s.score}</div>
           <div class="metrics">
             <div>Price<b>₹${s.price}</b></div>
             <div>Today<b style="color:${todayColor}">${s.today_change >= 0 ? '+' : ''}${s.today_change}%</b></div>
-            <div>5-Day<b style="color:${fiveDayColor}">${s.change >= 0 ? '+' : ''}${s.change}%</b></div>
+            <div>5-Day Growth<b style="color:${fiveDayColor}">${s.change >= 0 ? '+' : ''}${s.change}%</b></div>
             <div>Vol Surge<b>${s.vol_surge}x</b></div>
           </div>
-          <div style="font-size:10px; color:#8b949e; margin-bottom:10px;">PE: ${s.pe} | RSI: ${s.rsi} | Tech: ${s.tech}/40 | Fund: ${s.fund}/20</div>
+          <div style="font-size:10px; color:#8b949e; margin-bottom:8px;">PE: ${s.pe} | RSI: ${s.rsi} | Tech: ${s.tech}/40 | Fund: ${s.fund}/20</div>
           <a href="https://www.tradingview.com/chart/?symbol=NSE:${s.symbol}" target="_blank" class="btn-chart">📊 View Live Chart</a>
-          ${s.news_items.length ? `<div class="news-box"><span class="news-tag">NEWS:</span> <a href="${s.news_items[0].link}" target="_blank" style="color:var(--text); text-decoration:none;">${s.news_items[0].title}</a></div>` : ''}
+          ${(s.news_items && s.news_items.length) ? `
+            <div class="news-box">
+              <span class="news-tag">LIVE FEED:</span>
+              <a href="${s.news_items[0].link}" target="_blank" style="color:var(--text); text-decoration:none; display:block; margin-top:3px;">${s.news_items[0].title}</a>
+              <span class="news-meta">Source: ${s.news_items[0].source}</span>
+            </div>
+          ` : ''}
         </div>
       `;
     }
